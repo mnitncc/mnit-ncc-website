@@ -19,7 +19,7 @@ const eligibility = [
 
 const steps = [
   { title: "Watch for the enrollment notice", text: "Enrollment opens at the start of the academic session and is announced through the institute." },
-  { title: "Register your interest", text: "Submit your details as instructed in the notice. Seats are limited — the unit has a sanctioned strength of 54 cadets." },
+  { title: "Register your interest", text: "Submit your details as instructed in the notice. Seats are limited." },
   { title: "Selection", text: "Shortlisted students go through the selection process conducted by the unit with 8 Raj Bn NCC." },
   { title: "Enrolment & training", text: "Selected students are enrolled as cadets of the Senior Division (SD) or Senior Wing (SW) and begin training." },
 ];

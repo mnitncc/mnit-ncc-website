@@ -83,7 +83,7 @@ const Home = () => {
       {/* Aims & Pledge Section */}
       <section className="py-24">
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-12">
-          <SectionHeader title="one two three four" />
+          <SectionHeader title="Our vision and Values" />
           
           <div className="flex flex-col space-y-16 max-w-5xl mx-auto">
             {/* Aim */}
